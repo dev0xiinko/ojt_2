@@ -1,4 +1,5 @@
 {
+  "type": "module",
   "name": "test",
   "version": "0.1.0",
   "private": true,
@@ -9,6 +10,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@polkadot/api": "^16.5.4",
+    "@polkadot/api-contract": "^16.5.4",
+    "@polkadot/extension-dapp": "^0.62.6",
+    "dotenv": "^17.2.3",
     "next": "16.0.10",
     "react": "19.2.1",
     "react-dom": "19.2.1"
